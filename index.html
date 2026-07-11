@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anton Kolosov — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <base target="_blank">
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <span class="hero-label">Portfolio 2026</span>
+    <h1>Anton <strong>Kolosov</strong></h1>
+    <p class="hero-bio">
+      Backend developer working in Python and Go. Previously led backend development
+      for an intelligent document processing platform; now building my own products
+      across travel, gaming, and fintech.
+    </p>
+    <div class="hero-meta">
+      <span><span class="status-dot"></span> Open to collaborations</span>
+      <a href="mailto:kolosmiler@gmail.com">kolosmiler@gmail.com</a>
+      <a href="https://github.com/smiler25">GitHub</a>
+      <a href="https://www.linkedin.com/in/smiler25">LinkedIn</a>
+    </div>
+  </header>
+
+  <!-- Projects (rendered from projects.json by js/main.js) -->
+  <section class="section" id="projects">
+    <div class="section-header">
+      <span class="section-title">Selected Projects</span>
+      <span class="section-count" id="projects-count"></span>
+    </div>
+
+    <div class="projects-grid">
+      <noscript>
+        <p class="card-desc">Enable JavaScript to see the projects, or browse them on <a href="https://github.com/smiler25">GitHub</a>.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience" style="padding-top: 2rem;">
+    <div class="section-header">
+      <span class="section-title">Experience</span>
+      <span class="section-count">Previous role</span>
+    </div>
+
+    <div class="experience-card reveal">
+      <h3 class="exp-role">Lead Backend Developer</h3>
+      <a href="https://beorg.ru" class="exp-company">Beorg — intelligent document processing platform</a>
+      <p class="exp-summary">
+        10+ years in software development. Beyond writing code — managing developers, working
+        directly with clients, brainstorming product ideas, and decomposing them into
+        well-scoped tasks for the team.
+      </p>
+      <ul class="exp-points">
+        <li>Led a team of 2–3 developers building the backend of a document recognition and digitization platform serving banking, government, and retail clients.</li>
+        <li>Designed and maintained core document-processing pipelines — intake, routing, task distribution, and result delivery — handling hundreds of thousands of documents per day (peaking around a million), translating into several million operator tasks daily.</li>
+        <li>Built the platform's money flows end-to-end: task-based payout billing for 100+ operators with accounting-system integration, and customer-facing payments — payment provider integration, prepaid virtual balance, and pay-per-use metering.</li>
+        <li>Built customer-facing REST APIs and UI for bulk data upload/download, used by enterprise clients to integrate document flows into their own systems.</li>
+        <li>Developed the operator platform: APIs, UI, and WebSocket-based real-time task delivery and coordination for 100+ concurrent remote operators.</li>
+        <li>Evolved the architecture from a legacy monolith to a hybrid of services and microservices with async messaging and task queues.</li>
+      </ul>
+      <div class="exp-stack">
+        <span>Python / FastAPI</span>
+        <span>Go</span>
+        <span>Docker</span>
+        <span>RabbitMQ</span>
+        <span>WebSockets</span>
+        <span>MySQL</span>
+        <span>MongoDB</span>
+        <span>Redis</span>
+        <span>Elasticsearch</span>
+        <span>S3</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <ul class="footer-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="mailto:kolosmiler@gmail.com">Contact</a></li>
+    </ul>
+    <p>© 2026 Anton Kolosov.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

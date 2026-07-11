@@ -1,0 +1,29 @@
+[
+  {
+    "tag": "Tour Platform",
+    "name": "HappyByBike Explore",
+    "description": "Bike tour platform with guided and self-guided cycling adventures — browse and filter tours by type and location, arrange private rides, or book corporate group outings.",
+    "demo": "https://explore.happybybike.com"
+  },
+  {
+    "split": [
+      {
+        "label": "Party games",
+        "name": "GameAssist",
+        "demo": "https://gameassist.online"
+      },
+      {
+        "label": "Live scores",
+        "name": "Arena",
+        "demo": "https://scores.gameassist.online"
+      }
+    ],
+    "description": "A gaming ecosystem in two parts: a digital host for party games like Quiz Master, Mafia, and word games that handles rules, scores, and timers with TV broadcasting — and a live scoreboard platform with a competition engine for sports and climbing events."
+  },
+  {
+    "tag": "Fintech",
+    "name": "GeorgiaCalc",
+    "description": "Tax assistant for small business entrepreneurs in Georgia: income tracking with automatic NBG currency conversion, 1% turnover tax calculation, VAT monitoring, and step-by-step rs.ge filing guidance.",
+    "demo": "https://georgiacalc.com"
+  }
+]
