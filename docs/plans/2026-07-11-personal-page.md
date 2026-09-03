@@ -68,7 +68,7 @@ Order in `split` = left half, right half.
 - [x] Create `projects.json` with the template's example projects as placeholders (incl. both split cards)
 - [x] Create `Makefile` with `start` and `test` targets
 - [x] Verify rendered page matches `portfolio.html` in the browser (screenshots, console clean); drop `portfolio.html`
-- [ ] Init git repo, first commit *(user: create GitHub repo, enable Pages)*
+- [x] Init git repo, first commit *(user: create GitHub repo, enable Pages)*
 - [ ] User: replace placeholder identity, contact links, download files, and projects
 
 ## Out of scope
