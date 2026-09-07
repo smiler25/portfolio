@@ -31,5 +31,11 @@
     "name": "Surtitle",
     "description": "Surtitle turns a phone into a subtitle track for films that don't have one — a foreign print, a festival screening, a projector at home. Load an .srt and it runs on its own clock: no video, no pairing, no signal required.",
     "demo": "https://surtitle.app"
+  },
+  {
+    "tag": "Calculator",
+    "name": "NLCalc",
+    "description": "Natural-language calculator for currency and unit conversion, time and date math, percentages and VAT — parsed as you type, in symbols, words, or another language, on central-bank rates.",
+    "demo": "https://nlcalc.com"
   }
 ]
