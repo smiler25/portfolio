@@ -4,10 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anton Kolosov — Portfolio</title>
+  <meta name="description" content="Backend developer in Python and Go. I build and ship my own products — travel, gaming, fintech, film.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <base target="_blank">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
@@ -16,9 +18,9 @@
     <span class="hero-label">Portfolio 2026</span>
     <h1>Anton <strong>Kolosov</strong></h1>
     <p class="hero-bio">
-      Backend developer working in Python and Go. Previously led backend development
-      for an intelligent document processing platform; now building my own products
-      across travel, gaming, and fintech.
+      Backend developer working in Python and Go. I led backend for an intelligent
+      document processing platform at scale — and I keep building products of my own:
+      six of them live, across travel, gaming, fintech, and film.
     </p>
     <div class="hero-meta">
       <span><span class="status-dot"></span> Open to collaborations</span>
@@ -28,17 +30,74 @@
     </div>
   </header>
 
-  <!-- Projects (rendered from projects.json by js/main.js) -->
+  <!-- Products — cards below are generated from projects.json by `make build` -->
   <section class="section" id="projects">
     <div class="section-header">
-      <span class="section-title">Selected Projects</span>
-      <span class="section-count" id="projects-count"></span>
+      <span class="section-title">Own Products</span>
+      <!-- count:start -->
+      <span class="section-count">06 live products</span>
+      <!-- count:end -->
     </div>
 
+    <p class="section-lede">
+      Products I came up with, built end-to-end, and took to a working state — backend,
+      frontend, and infrastructure. Every one of them is live and in use today.
+    </p>
+
     <div class="projects-grid">
-      <noscript>
-        <p class="card-desc">Enable JavaScript to see the projects, or browse them on <a href="https://github.com/smiler25">GitHub</a>.</p>
-      </noscript>
+      <!-- projects:start — generated from projects.json, do not edit by hand -->
+        <article class="card reveal">
+          <span class="card-tag">Tour Platform</span>
+          <h3 class="card-title">HappyByBike Explore</h3>
+          <p class="card-desc">Bike tour platform with guided and self-guided cycling adventures — browse and filter tours by type and location, arrange private rides, or book corporate group outings.</p>
+          <a href="https://explore.happybybike.com" class="card-link">
+            Visit site
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </article>
+        <article class="card double reveal">
+          <div class="split-container">
+            <a href="https://gameassist.online" class="split-half left" aria-label="Visit GameAssist">
+              <span class="split-label">Party games</span>
+              <span class="split-title">GameAssist</span>
+              <span class="split-arrow"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+            </a>
+            <a href="https://scores.gameassist.online" class="split-half right" aria-label="Visit Arena">
+              <span class="split-label">Live scores</span>
+              <span class="split-title">Arena</span>
+              <span class="split-arrow"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+            </a>
+          </div>
+          <div class="shared-desc">A gaming ecosystem in two parts: a digital host for party games like Quiz Master, Mafia, and word games that handles rules, scores, and timers with TV broadcasting — and a live scoreboard platform with a competition engine for sports and climbing events.</div>
+        </article>
+        <article class="card reveal">
+          <span class="card-tag">Fintech</span>
+          <h3 class="card-title">GeorgiaCalc</h3>
+          <p class="card-desc">Tax assistant for small business entrepreneurs in Georgia: income tracking with automatic NBG currency conversion, 1% turnover tax calculation, VAT monitoring, and step-by-step rs.ge filing guidance.</p>
+          <a href="https://georgiacalc.com" class="card-link">
+            Visit site
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </article>
+        <article class="card reveal">
+          <span class="card-tag">Second Screen</span>
+          <h3 class="card-title">Surtitle</h3>
+          <p class="card-desc">Surtitle turns a phone into a subtitle track for films that don&apos;t have one — a foreign print, a festival screening, a projector at home. Load an .srt and it runs on its own clock: no video, no pairing, no signal required.</p>
+          <a href="https://surtitle.app" class="card-link">
+            Visit site
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </article>
+        <article class="card reveal">
+          <span class="card-tag">Calculator</span>
+          <h3 class="card-title">NLCalc</h3>
+          <p class="card-desc">Natural-language calculator for currency and unit conversion, time and date math, percentages and VAT — parsed as you type, in symbols, words, or another language, on central-bank rates.</p>
+          <a href="https://nlcalc.com" class="card-link">
+            Visit site
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </article>
+      <!-- projects:end -->
     </div>
   </section>
 
@@ -65,17 +124,42 @@
         <li>Developed the operator platform: APIs, UI, and WebSocket-based real-time task delivery and coordination for 100+ concurrent remote operators.</li>
         <li>Evolved the architecture from a legacy monolith to a hybrid of services and microservices with async messaging and task queues.</li>
       </ul>
+
       <div class="exp-stack">
-        <span>Python / FastAPI</span>
-        <span>Go</span>
-        <span>Docker</span>
-        <span>RabbitMQ</span>
-        <span>WebSockets</span>
-        <span>MySQL</span>
-        <span>MongoDB</span>
-        <span>Redis</span>
-        <span>Elasticsearch</span>
-        <span>S3</span>
+        <div class="stack-group">
+          <span class="stack-label">Backend</span>
+          <div class="stack-items">
+            <span>Python</span>
+            <span>Go</span>
+            <span>FastAPI</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <span class="stack-label">Data</span>
+          <div class="stack-items">
+            <span>MySQL</span>
+            <span>MongoDB</span>
+            <span>Redis</span>
+            <span>Elasticsearch</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <span class="stack-label">Infrastructure</span>
+          <div class="stack-items">
+            <span>Docker</span>
+            <span>RabbitMQ</span>
+            <span>S3</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <span class="stack-label">Architecture</span>
+          <div class="stack-items">
+            <span>REST</span>
+            <span>WebSockets</span>
+            <span>Async processing</span>
+            <span>Microservices</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -83,8 +167,8 @@
   <!-- Footer -->
   <footer class="footer">
     <ul class="footer-links">
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects" target="_self">Products</a></li>
+      <li><a href="#experience" target="_self">Experience</a></li>
       <li><a href="mailto:kolosmiler@gmail.com">Contact</a></li>
     </ul>
     <p>© 2026 Anton Kolosov.</p>

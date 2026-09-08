@@ -152,6 +152,15 @@ h1, h2, h3, h4 {
   font-size: 0.875rem;
   color: var(--text-muted);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.section-lede {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 620px;
+  margin: -1.5rem 0 2.5rem;
 }
 
 /* --- Grid --- */
@@ -401,12 +410,34 @@ h1, h2, h3, h4 {
 }
 
 .exp-stack {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 1.75rem 2.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.75rem;
+}
+
+.stack-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.stack-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.stack-items {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-.exp-stack span {
+.stack-items span {
   font-family: 'Space Grotesk', sans-serif;
   font-size: 0.75rem;
   font-weight: 600;
@@ -451,15 +482,33 @@ h1, h2, h3, h4 {
 }
 
 /* --- Animations --- */
-.reveal {
+/* Scoped to .js (set on <html> by an inline script) so that with JavaScript
+   disabled the prebuilt cards stay visible instead of sitting at opacity 0. */
+.js .reveal {
   opacity: 0;
   transform: translateY(30px);
   transition: opacity 0.6s ease, transform 0.6s ease;
 }
 
-.reveal.visible {
+.js .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .status-dot {
+    animation: none;
+  }
 }
 
 /* --- Responsive --- */
